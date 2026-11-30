@@ -1,0 +1,12 @@
+# Keep the private source report, editable documents, and archives out of Git.
+*.docx
+*.zip
+SWE3050 project documentation.pdf
+*-original.pdf
+
+# Only the explicitly sanitized PDF belongs in a future public copy.
+*.pdf
+!wordpress-qa-testing-report-sanitized.pdf
+
+.DS_Store
+Thumbs.db
